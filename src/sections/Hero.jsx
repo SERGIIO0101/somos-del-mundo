@@ -37,27 +37,29 @@ const Hero = () => {
         ></div>
       </div>
 
-      <div className="max-w-5xl text-center relative z-10">
+      {/* Ajuste: pt-32 para que el contenido no quede debajo de la Navbar */}
+      <div className="max-w-5xl text-center relative z-10 pt-32 md:pt-20">
         <div className="inline-block mb-8 px-4 py-1.5 border border-somos-cyan/20 rounded-full bg-somos-cyan/5">
-   <span className="text-[10px] uppercase tracking-[0.4em] text-somos-cyan font-bold">
-     Psicóloga • Madre • Ciudadana del Mundo
-   </span>
-</div>
+          <span className="text-[10px] uppercase tracking-[0.4em] text-somos-cyan font-bold">
+            Psicóloga • Madre • Ciudadana del Mundo
+          </span>
+        </div>
 
-<h1 
-  className="font-handwriting text-9xl md:text-[12rem] text-somos-dark leading-none mb-8"
->
-  Jenny Montoya
-</h1>
+        <h1 
+          className="font-handwriting text-8xl md:text-[10rem] lg:text-[12rem] text-somos-dark leading-none mb-8"
+        >
+          Jenny Montoya
+        </h1>
 
-<p className="text-xl md:text-3xl text-slate-600 font-light leading-relaxed">
-  Especialista en acompañar a quienes habitan entre culturas y fronteras, guiando procesos de <span className="text-somos-dark font-semibold">identidad, resiliencia y pertenencia</span>.
-</p>
+        <div className="max-w-3xl mx-auto mb-10">
+          <p className="text-xl md:text-3xl text-slate-600 font-light leading-relaxed">
+            Especialista en acompañar a quienes habitan entre culturas y fronteras, guiando procesos de <span className="text-somos-dark font-semibold">identidad, resiliencia y pertenencia</span>.
+          </p>
+        </div>
 
-<p className="text-[9px] uppercase tracking-[0.8em] text-slate-500">
-  Transformando distancias en raíces
-</p>
-
+        <p className="text-[9px] uppercase tracking-[0.8em] text-slate-500 mb-12">
+          Transformando distancias en raíces
+        </p>
 
         <div className="flex flex-col sm:flex-row justify-center items-center gap-12">
           <a href="#sobre-mi" className="text-[10px] font-bold tracking-[0.4em] text-slate-400 hover:text-somos-cyan transition-colors uppercase py-2">

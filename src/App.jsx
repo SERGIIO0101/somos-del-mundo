@@ -1,6 +1,7 @@
 import React from "react";
 import Navbar from "./sections/Navbar";
 import Hero from "./sections/Hero";
+import Eventos from "./sections/Eventos";
 import Autora from "./sections/Autora"; 
 import Metodologia from "./sections/Metodologia";
 import Expertise from "./sections/Expertise"
@@ -14,14 +15,14 @@ function App() {
     <div className="min-h-screen bg-white">
       <Navbar />
       <Hero />
-      {/* Las iremos activando una a una cuando creemos los archivos */}
-      {<Autora />}
-      {<Metodologia />}
-      {<Expertise />}
-      {<AquienAcompano />}
-      {<Sinopsis />}
-      {<Contacto />}
-      {<Footer />}
+      <Eventos />
+      <Autora />
+      <Metodologia />
+      <Expertise />
+      <AquienAcompano />
+      <Sinopsis />
+      <Contacto />
+      <Footer />
     </div>
   );
 }

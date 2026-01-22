@@ -3,8 +3,9 @@ import React from 'react';
 const Autora = () => {
   return (
     <section id="sobre-mi" className="py-24 bg-white overflow-hidden relative min-h-[80vh] flex items-center">
+      {/* Mapa de fondo sutil */}
       <div 
-        className="absolute inset-0 z-0 opacity-[0.08] pointer-events-none" 
+        className="absolute inset-0 z-0 opacity-[0.05] pointer-events-none" 
         style={{ 
           backgroundImage: 'url(/mapa-mundo-sutil.png)', 
           backgroundSize: 'contain', 
@@ -14,7 +15,7 @@ const Autora = () => {
       ></div>
 
       <div className="container mx-auto px-6 max-w-6xl relative z-10">
-        <div className="flex flex-col md:flex-row items-center justify-center gap-12 md:gap-20">
+        <div className="flex flex-col md:row items-center justify-center gap-12 md:gap-20">
 
           {/* Imagen de la autora */}
           <div className="w-full md:w-1/2 flex justify-center md:justify-end">
@@ -28,8 +29,9 @@ const Autora = () => {
                   onError={(e) => { e.target.src = "https://via.placeholder.com/600x600?text=Jenny+Montoya"; }}
                 />
               </div>
+              {/* Rectificación de color en el icono flotante */}
               <div className="absolute bottom-4 right-4 md:bottom-10 md:right-10 bg-white p-4 rounded-full shadow-xl z-20 animate-float border border-slate-50">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" strokeWidth="1.5">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="text-somos-cyan">
                   <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z"></path>
                 </svg>
               </div>
@@ -57,11 +59,7 @@ const Autora = () => {
                 </p>
                 
                 <p>
-                  Como madre de cuatro hijos, cada uno nacido en una nación diferente, he aprendido que la pertenencia no se encuentra en un lugar, sino en la construcción diaria de la identidad. Esta vivencia me inspiró a escribir <strong>#SomosdelMundo</strong>, un libro que acompaña a quienes transitan entre culturas y fronteras.
-                </p>
-
-                <p>
-                  Mi trabajo integra la observación técnica de la escritura con la empatía clínica, buscando guiar a las personas en procesos de autoexploración y sanación. Además, ofrezco conferencias y talleres que promueven el empoderamiento y la reconstrucción de la identidad en contextos multiculturales.
+                  Como madre de cuatro hijos, cada uno nacido en una nación diferente, he aprendido que la pertenencia no se encuentra en un lugar, sino en la construcción diaria de la identidad. Esta vivencia me inspiró a escribir <strong className="text-somos-dark">#SomosdelMundo</strong>, un libro que acompaña a quienes transitan entre culturas y fronteras.
                 </p>
 
                 <div className="relative py-4 pl-6 border-l-2 border-somos-cyan/30">
@@ -72,40 +70,34 @@ const Autora = () => {
               </div>
             </div>
           </div>
-
         </div>
 
-        {/* Frase adicional inspiradora */}
-        <div className="bg-slate-50 p-8 rounded-3xl border-l-4 border-somos-cyan mt-10">
-          <p className="font-serif text-xl text-slate-700 leading-relaxed italic">
-            "Mi consultorio no tiene paredes fijas porque el dolor de la distancia tampoco las tiene. Mi vida es el reflejo de lo que enseño: que la identidad se construye cada día, en cualquier lugar."
+        {/* Frase adicional - Ajuste de sutileza */}
+        <div className="bg-white p-8 rounded-3xl border border-stone-100 shadow-sm mt-16 max-w-4xl mx-auto">
+          <p className="font-light text-xl text-slate-700 leading-relaxed italic text-center">
+            "Mi vida es el reflejo de lo que enseño: que la identidad se construye cada día, en cualquier lugar."
           </p>
-          <div className="mt-4 flex items-center gap-4">
-            <div className="h-[1px] w-12 bg-slate-300"></div>
-            <p className="text-[10px] uppercase tracking-widest font-bold text-slate-400">
-              Madre, Migrante, Psicóloga y Escritora
+          <div className="mt-6 flex flex-col items-center gap-3">
+            <div className="h-[1px] w-12 bg-somos-cyan/30"></div>
+            <p className="text-[9px] uppercase tracking-[0.4em] font-bold text-somos-cyan">
+              Madre • Migrante • Psicóloga • Escritora
             </p>
           </div>
         </div>
 
-        {/* Cifras de autoridad */}
-        <div className="mt-24 grid grid-cols-2 md:grid-cols-4 gap-8 py-12 border-t border-slate-100">
-          <div className="text-center">
-            <div className="text-4xl font-serif text-somos-dark mb-1">15+</div>
-            <div className="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Años de Clínica</div>
-          </div>
-          <div className="text-center">
-            <div className="text-4xl font-serif text-somos-dark mb-1">4</div>
-            <div className="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Países Vividos</div>
-          </div>
-          <div className="text-center">
-            <div className="text-4xl font-serif text-somos-dark mb-1">1</div>
-            <div className="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Libro Publicado</div>
-          </div>
-          <div className="text-center">
-            <div className="text-4xl font-serif text-somos-dark mb-1">Global</div>
-            <div className="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Atención Online</div>
-          </div>
+        {/* Cifras de autoridad - Rectificación tipográfica */}
+        <div className="mt-24 grid grid-cols-2 md:grid-cols-4 gap-8 py-12 border-t border-stone-100">
+          {[
+            { n: "15+", t: "Años de Clínica" },
+            { n: "4", t: "Países Vividos" },
+            { n: "1", t: "Libro Publicado" },
+            { n: "Global", t: "Atención Online" }
+          ].map((item, idx) => (
+            <div key={idx} className="text-center">
+              <div className="text-4xl font-handwriting text-somos-dark mb-2">{item.n}</div>
+              <div className="text-[9px] uppercase tracking-[0.3em] text-slate-400 font-bold">{item.t}</div>
+            </div>
+          ))}
         </div>
       </div>
     </section>
@@ -113,4 +105,3 @@ const Autora = () => {
 };
 
 export default Autora;
-

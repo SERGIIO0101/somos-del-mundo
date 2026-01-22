@@ -5,12 +5,12 @@ const Metodologia = () => {
     {
       titulo: "Duelo Migratorio",
       descripcion:
-        "Migrar implica pérdidas visibles e invisibles. Acompaño procesos de duelo vinculados al país de origen, la familia, la lengua y la identidad, facilitando una integración emocional saludable en nuevos contextos culturales."
+        "Migrar implica pérdidas visibles e invisibles. Acompaño procesos de duelo vinculados al país de origen, la familia, la lengua y la identidad, facilitando una integración emocional saludable."
     },
     {
       titulo: "Lectura de la Escritura",
       descripcion:
-        "La grafología se integra como herramienta proyectiva para acceder a dimensiones profundas de la personalidad. La escritura revela procesos emocionales que muchas veces no logran expresarse con palabras."
+        "La grafología se integra como herramienta proyectiva para acceder a dimensiones profundas de la personalidad. La escritura revela procesos que muchas veces no logran expresarse con palabras."
     },
     {
       titulo: "Identidad en Movimiento",
@@ -20,8 +20,9 @@ const Metodologia = () => {
   ];
 
   return (
-    <section id="servicios" className="py-24 bg-slate-50 relative overflow-hidden">
-      <div className="absolute -right-32 top-1/3 w-72 h-72 bg-somos-cyan/5 rounded-full blur-3xl"></div>
+    <section id="servicios" className="py-24 bg-white relative overflow-hidden">
+      {/* Decoración sutil de fondo */}
+      <div className="absolute -right-32 top-1/3 w-96 h-96 bg-somos-cyan/5 rounded-full blur-[100px] pointer-events-none"></div>
 
       <div className="container mx-auto px-6 max-w-6xl relative z-10">
         <div className="max-w-3xl mb-20">
@@ -32,36 +33,38 @@ const Metodologia = () => {
             </span>
           </div>
 
-          <h2 className="text-5xl md:text-6xl font-handwriting text-somos-dark mb-8">
+          <h2 className="text-5xl md:text-7xl font-handwriting text-somos-dark mb-8">
             Acompañar desde la experiencia
           </h2>
 
-          <p className="text-slate-600 text-lg leading-relaxed font-light">
-            Mi enfoque combina la psicología clínica con herramientas proyectivas
+          <p className="text-slate-600 text-lg md:text-xl leading-relaxed font-light text-pretty">
+            Mi enfoque combina la psicología clínica con herramientas proyectivas 
             y una comprensión profunda de la migración como experiencia vital.
-            No trabajo desde fórmulas rígidas, sino desde la escucha, el contexto
-            y la historia única de cada persona.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-10">
+        <div className="grid md:grid-cols-3 gap-8">
           {pilares.map((pilar, index) => (
             <div
               key={index}
-              className="bg-white p-10 rounded-[2.5rem] border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-500 flex flex-col"
+              className="group bg-white p-10 rounded-[2rem] border border-stone-100 shadow-sm hover:shadow-2xl hover:shadow-somos-cyan/5 transition-all duration-700 flex flex-col"
             >
-              <h3 className="text-2xl font-bold text-somos-dark mb-6">
+              {/* Rectificación: Título con fuente de marca */}
+              <h3 className="text-4xl font-handwriting text-somos-dark mb-6 group-hover:text-somos-cyan transition-colors duration-500">
                 {pilar.titulo}
               </h3>
 
-              <p className="text-slate-500 leading-relaxed font-light flex-grow">
+              <p className="text-slate-500 leading-relaxed font-light text-sm flex-grow">
                 {pilar.descripcion}
               </p>
 
-              <div className="mt-10 pt-6 border-t border-slate-100">
-                <span className="text-[10px] uppercase tracking-widest font-bold text-somos-cyan">
-                  Enfoque terapéutico
-                </span>
+              <div className="mt-10 pt-6 border-t border-stone-50">
+                <div className="flex items-center gap-2">
+                  <div className="w-1.5 h-1.5 rounded-full bg-somos-cyan/40"></div>
+                  <span className="text-[9px] uppercase tracking-[0.2em] font-bold text-somos-cyan">
+                    Enfoque terapéutico
+                  </span>
+                </div>
               </div>
             </div>
           ))}
